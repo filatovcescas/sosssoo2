@@ -2,8 +2,9 @@ import asyncio
 from aiogram import Bot, Dispatcher, F
 from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKeyboardButton
 from aiogram.filters import CommandStart
+import os
 
-BOT_TOKEN = "ВСТАВЬ_ТОКЕН_БОТА"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 SUPPORT_USER = "Elorz"
 BUY_TEXT = "Здравствуйте! Хочу купить подписку на Читы на Стендофф 2."
